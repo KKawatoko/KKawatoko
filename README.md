@@ -1,16 +1,19 @@
-## Hi there 👋
+## About me
+水産×ITのプロジェクト「ZIFISH」を応援しているエンジニアです。
+社員や営業ではありませんが、
+このコンセプトに共感してシステム開発を手伝っています。
 
-<!--
-**KKawatoko/KKawatoko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+YouTubeで、この取り組みについて発信しています。
 
-Here are some ideas to get you started:
+## Why this GitHub exists
+このGitHubは、
+- 壁打ち
+- 小さな検証
+- 思想に共感した人との対話
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+をするための、ゆるい入口として使っています。
+
+## Contact
+ZIFISHの取り組みや開発に少しでも興味があれば、
+Issue や Discussion から気軽に声をかけてください。
+雑談ベースでも大丈夫です。
